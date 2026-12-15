@@ -1,0 +1,38 @@
+# Build artifacts
+/build/
+/dist/
+/out/
+/bin/
+/obj/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Dependencies / packages
+/node_modules/
+/vendor/
+*.lock
+
+# IDE & editor
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+.DS_Store
+
+# Logs & temp
+*.log
+*.tmp
+/tmp/
+
+# Game assets — never commit proprietary/ripped content
+/assets/
+*.pak
+*.pkg
